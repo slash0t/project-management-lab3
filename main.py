@@ -72,7 +72,7 @@ def create_project_burndown(completed_work, backlog_changes, deadline):
                      label=f'Тренд (R²={r_value ** 2:.2f})')
 
             # можно добавить вертикальную линию прогноза
-            plt.axvline(x=completion_iteration, color='green', linestyle=':',
+            plt.axvline(x=completion_iteration + 1, color='green', linestyle=':',
                         label=f'Прогноз завершения: итерация {completion_iteration + 1}')
         else:
             plt.plot(x, trend_line, 'r--', linewidth=2,
